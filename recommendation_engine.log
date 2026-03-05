@@ -1,0 +1,12 @@
+2026-03-05 21:45:24,465 - RecEngine - INFO - --- STARTING RECOMMENDATION ENGINE INTEGRATION TEST ---
+2026-03-05 21:45:24,465 - RecEngine - INFO - Registered scorer: GenreMatch (weight=0.8)
+2026-03-05 21:45:24,466 - RecEngine - INFO - Registered scorer: Popularity (weight=0.2)
+2026-03-05 21:45:24,466 - RecEngine - INFO - --- INTEGRATION TEST COMPLETE ---
+2026-03-05 21:45:49,134 - RecEngine - INFO - --- STARTING RECOMMENDATION ENGINE INTEGRATION TEST ---
+2026-03-05 21:45:49,134 - RecEngine - INFO - Registered scorer: GenreMatch (weight=0.8)
+2026-03-05 21:45:49,134 - RecEngine - INFO - Registered scorer: Popularity (weight=0.2)
+2026-03-05 21:45:49,137 - RecEngine - INFO - --- INTEGRATION TEST COMPLETE ---
+2026-03-05 21:46:09,844 - RecEngine - INFO - --- STARTING RECOMMENDATION ENGINE INTEGRATION TEST ---
+2026-03-05 21:46:09,845 - RecEngine - INFO - Registered scorer: GenreMatch (weight=0.8)
+2026-03-05 21:46:09,845 - RecEngine - INFO - Registered scorer: Popularity (weight=0.2)
+2026-03-05 21:46:09,845 - RecEngine - INFO - --- INTEGRATION TEST COMPLETE ---
